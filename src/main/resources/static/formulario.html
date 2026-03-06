@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Guardar Rutina</title>
+</head>
+<body>
+<h2>Guardar Rutina</h2>
+<form action="http://localhost:8080/rutina/guardar" method="post">
+    <label>ID Entrenador:</label><br>
+    <input type="number" name="idEntrenador"><br><br>
+
+    <label>Nombre:</label><br>
+    <input type="text" name="nombre"><br><br>
+
+    <label>Objetivo:</label><br>
+    <input type="text" name="objetivo"><br><br>
+
+    <label>Nivel:</label><br>
+    <input type="text" name="nivel"><br><br>
+
+    <label>Descripción:</label><br>
+    <input type="text" name="descripcion"><br><br>
+
+    <label>Duración (minutos):</label><br>
+    <input type="number" name="duracionMinutos"><br><br>
+
+    <button type="submit">Guardar</button>
+</form>
+</body>
+</html>
